@@ -1,0 +1,36 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/battle_scene.gd" id="1"]
+
+[node name="Battle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Formasi" type="Node2D" parent="."]
+
+[node name="P0" type="Marker2D" parent="Formasi"]
+position = Vector2(243, 420)
+scale = Vector2(1.0, 1.0)
+
+[node name="P1" type="Marker2D" parent="Formasi"]
+position = Vector2(426, 392)
+scale = Vector2(0.92, 0.92)
+
+[node name="P2" type="Marker2D" parent="Formasi"]
+position = Vector2(590, 366)
+scale = Vector2(0.8, 0.8)
+
+[node name="E0" type="Marker2D" parent="Formasi"]
+position = Vector2(900, 404)
+scale = Vector2(0.95, 0.95)
+
+[node name="E1" type="Marker2D" parent="Formasi"]
+position = Vector2(1035, 420)
+scale = Vector2(1.0, 1.0)
+
+[node name="E2" type="Marker2D" parent="Formasi"]
+position = Vector2(1120, 380)
+scale = Vector2(0.8, 0.8)

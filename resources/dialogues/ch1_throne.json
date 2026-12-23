@@ -1,0 +1,74 @@
+{
+  "id": "ch1_throne",
+  "narrator_mode": "black_screen",
+  "location": "Ruang Singgasana — Istana Medang Kamulan",
+  "bg": "istana_cengkar",
+  "bgm": "palace_throne",
+  "ambient": "palace",
+  "atmosphere": "crimson",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch3_narasi_01",
+      "text": "Aji Saka dibawa masuk ke ruang singgasana. Dari atas takhta batu, Prabu Dewata Cengkar menatap dingin ke arahnya.",
+      "chars": []
+    },
+    {
+      "who": "Pengawal Elit",
+      "speaker": "pengawal_elit",
+      "vo": "ch3_throne_01_elit",
+      "text": "Ampun, Paduka. Pemuda ini membuat keributan di gerbang tadi. Ia memaksa masuk... katanya hendak menyerahkan diri sebagai santapan Paduka.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "pengawal_elit", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Prabu Dewata Cengkar",
+      "speaker": "dewata_cengkar",
+      "vo": "ch3_throne_02_cengkar",
+      "sfx": "gong",
+      "text": "Oh? Baru kali ini ada mangsa yang datang sendiri. Siapa namamu, anak muda?",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "dewata_cengkar", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch3_throne_03_aji",
+      "text": "Namaku Aji Saka, Paduka. Aku bersedia menjadi santapan Paduka, asalkan satu permintaanku dikabulkan lebih dulu."
+    },
+    {
+      "who": "Prabu Dewata Cengkar",
+      "speaker": "dewata_cengkar",
+      "vo": "ch3_throne_04_cengkar",
+      "text": "Satu permintaan sebelum mati? Katakan saja, apa maumu."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch3_throne_05_aji",
+      "effect": "zoom_in",
+      "text": "Berikan aku tanah seluas kain ikat kepalaku."
+    },
+    {
+      "who": "Prabu Dewata Cengkar",
+      "speaker": "dewata_cengkar",
+      "vo": "ch3_throne_06_cengkar",
+      "effect": "zoom_reset",
+      "text": "Hanya seluas ikat kepala? ... Mudah saja. Tapi kau berani membuat keributan di gerbangku, lalu bicara tanpa rasa takut. Pengawal — beri pemuda ini pelajaran!"
+    },
+    {
+      "who": "Pengawal Elit",
+      "speaker": "pengawal_elit",
+      "vo": "ch3_throne_07_elit",
+      "text": "Baik, Paduka! Akan kubuat dia berlutut di hadapan Paduka!",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "pengawal_elit", "side": "right", "expr": "angry"}
+      ]
+    }
+  ]
+}

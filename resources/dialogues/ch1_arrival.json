@@ -1,0 +1,46 @@
+{
+  "id": "ch1_arrival",
+  "narrator_mode": "black_screen",
+  "location": "Desa Medang Kamulan",
+  "bg": "desa_medang",
+  "bgm": "medang",
+  "ambient": "wind",
+  "atmosphere": "mist",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch1_narasi_01",
+      "text": "Di ujung pengembaraannya, Aji Saka dan Sembada tiba di Medang Kamulan — sebuah negeri yang subur dan asri.",
+      "chars": []
+    },
+    {
+      "who": "NARATOR",
+      "vo": "ch1_narasi_02",
+      "text": "Mereka menumpang di rumah seorang janda bernama Nyai Sengkeran. Sejak itu, warga desa hingga Patih Kamulan sering datang belajar ilmu kepada Aji Saka.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "sembada", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "NARATOR",
+      "vo": "ch1_narasi_03",
+      "bgm": "medang_tension",
+      "text": "Namun ketenangan negeri itu perlahan sirna. Satu per satu penduduk menghilang, dan desa-desa di sekitar istana mendadak sepi.",
+      "effect": "zoom_in"
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch1_arr_01_aji",
+      "text": "Sembada, lihat halaman desa ini. Hari sudah siang, tapi sepi sekali... tak ada orang lewat.",
+      "effect": "zoom_reset"
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch1_arr_02_sembada",
+      "text": "Iya, Tuanku. Dari pagi hanya Nyai Sengkeran yang duduk di depan rumah, kelihatan cemas. Ayo kita temui beliau."
+    }
+  ]
+}

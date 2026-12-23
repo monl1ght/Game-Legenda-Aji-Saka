@@ -1,0 +1,95 @@
+{
+  "id": "ch3_conflict",
+  "narrator_mode": "black_screen",
+  "location": "Pulau Majeti — Senja",
+  "bg": "majeti_duel",
+  "bgm": "majeti_tension",
+  "ambient": "ocean",
+  "atmosphere": "twilight",
+  "lighting": "majeti_senja",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch7_narasi_01",
+      "sfx": "step",
+      "text": "Matahari semakin rendah di balik lautan. Sejak siang, Sembada telah berusaha membujuk Dora, tetapi sahabatnya itu tetap pada pendiriannya. Tak seorang pun menyangka bahwa pertemuan yang telah lama mereka nantikan akan berakhir seperti ini.",
+      "chars": []
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch7_01_sembada",
+      "stage": "Menatap laut, berusaha menahan diri",
+      "cam_zoom": 1.03,
+      "text": "Sudah hampir malam, Dora. Apa kita harus terus berdebat seperti ini? Aku hanya ingin membawa keris itu pulang kepada Tuanku.",
+      "chars": [
+        {"id": "sembada", "side": "left", "expr": "talk"},
+        {"id": "dora", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch7_02_dora",
+      "stage": "Menggeleng pelan, merasa serba salah",
+      "text": "Kalau saja bukan keris itu yang kau minta, Sembada... Apa pun yang kumiliki di pulau ini akan kuberikan kepadamu."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch7_03_sembada",
+      "stage": "Terdiam sejenak, lalu melangkah mendekat",
+      "cam_zoom": 1.06,
+      "text": "Aku mengenalmu, Dora. Aku tahu kau tidak akan mengingkari janjimu. Tapi aku juga punya kewajiban kepada beliau. Jangan paksa aku mengambilnya sendiri."
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch7_04_dora",
+      "stage": "Terkejut, tangannya menyentuh hulu keris",
+      "text": "Kau... sungguh akan melakukannya? Setelah sekian lama kita tidak bertemu, kau hendak menghunus senjata di hadapanku?"
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch7_05_sembada",
+      "stage": "Menggenggam tombak dengan berat hati",
+      "text": "Kau pikir aku menginginkan ini? Sepanjang perjalanan kemari, aku membayangkan kita akan bertemu lagi dan berbincang seperti dahulu. Bukan seperti ini, Dora."
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch7_06_dora",
+      "stage": "Kecewa, perlahan menghunus keris pusaka",
+      "sfx": "keris_clash",
+      "cam_zoom": 1.08,
+      "text": "Kalau begitu, jangan lakukan. Kumohon, Sembada... jangan maju lagi. Aku tidak ingin melukaimu."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch7_07_sembada",
+      "stage": "Menarik napas lalu mengangkat tombak",
+      "sfx": "spear",
+      "text": "Maafkan aku, Dora. Aku tidak bisa kembali tanpa keris itu.",
+      "chars": [
+        {"id": "sembada", "side": "left", "expr": "angry"},
+        {"id": "dora", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch7_08_dora",
+      "stage": "Menguatkan genggaman dengan suara lirih",
+      "sfx": "oath_bell",
+      "cam_zoom": 1.11,
+      "effect": "zoom_in",
+      "text": "Mengapa harus begini, Sembada... Mengapa harus denganmu?",
+      "chars": [
+        {"id": "sembada", "side": "left", "expr": "angry"},
+        {"id": "dora", "side": "right", "expr": "angry"}
+      ]
+    }
+  ]
+}

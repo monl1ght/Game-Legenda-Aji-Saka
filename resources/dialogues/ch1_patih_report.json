@@ -1,0 +1,107 @@
+{
+  "id": "ch1_patih_report",
+  "narrator_mode": "black_screen",
+  "location": "Rumah Nyai Sengkeran — Medang Kamulan",
+  "bg": "desa_medang",
+  "bgm": "medang_tension",
+  "ambient": "wind",
+  "atmosphere": "mist",
+  "lines": [
+    {
+      "who": "Nyai Sengkeran",
+      "speaker": "nyai_sengkeran",
+      "vo": "ch1_patih_01_nyai",
+      "text": "Aji Saka... aku takut sekali. Semalam ada tetangga lagi yang dijemput paksa ke istana, dan sampai pagi tak kembali.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "nyai_sengkeran", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch1_patih_02_aji",
+      "text": "Dibawa ke istana untuk apa, Nyai?"
+    },
+    {
+      "who": "Nyai Sengkeran",
+      "speaker": "nyai_sengkeran",
+      "vo": "ch1_patih_02b_nyai",
+      "text": "Tidak ada yang berani mencari tahu, Aji Saka... yang jelas, tak satu pun dari mereka pernah pulang."
+    },
+    {
+      "who": "Patih Kamulan",
+      "speaker": "patih_kamulan",
+      "vo": "ch1_patih_03_patih",
+      "stage": "Datang tergesa dengan wajah gelisah",
+      "sfx": "step",
+      "text": "Maafkan aku datang tergesa, Aji Saka... Rakyat sudah tak tahan lagi. Setiap hari Prabu Dewata Cengkar meminta satu penduduk untuk menjadi santapannya.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "patih_kamulan", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch1_patih_04_sembada",
+      "text": "Apa?! Raja memakan manusia?!",
+      "chars": [
+        {"id": "sembada", "side": "left", "expr": "angry"},
+        {"id": "patih_kamulan", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Patih Kamulan",
+      "speaker": "patih_kamulan",
+      "vo": "ch1_patih_05_patih",
+      "text": "Benar, Sembada. Tidak ada yang berani melawan. Aku sendiri sebagai patih tak berdaya menahan titahnya, dan semua orang hidup dalam ketakutan."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch1_patih_06_aji",
+      "stage": "Terdiam sejenak, lalu mengepalkan tangan",
+      "bgm": "palace_dark",
+      "text": "Kalau dibiarkan terus, rakyat desa ini akan habis. Aku tidak bisa tinggal diam.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "patih_kamulan", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Patih Kamulan",
+      "speaker": "patih_kamulan",
+      "vo": "ch1_patih_07_patih",
+      "text": "Tapi apa yang bisa kau lakukan, Aji Saka? Jika kau menghadap begitu saja, nyawamu sendiri yang akan melayang."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch1_patih_08_aji",
+      "text": "Aku bukan datang untuk mencari mati, Patih. Aku akan menghadap Prabu Dewata Cengkar — ada cara yang sudah kupikirkan."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch1_patih_09_sembada",
+      "text": "Aku ikut, Aji Saka. Aku tak bisa membiarkanmu masuk ke istana sendirian.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "sembada", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch1_patih_10_aji",
+      "text": "Jangan, Sembada. Kali ini aku memang harus menghadapnya sendiri. Tolong jaga Nyai di sini, dan percayalah kepadaku."
+    },
+    {
+      "who": "NARATOR",
+      "vo": "ch1_narasi_04",
+      "text": "Aji Saka pun melangkah menuju Istana Medang Kamulan. Di depan gerbang yang gelap, para pengawal raja telah bersiaga menghadang siapa pun yang berani mendekat.",
+      "chars": []
+    }
+  ]
+}

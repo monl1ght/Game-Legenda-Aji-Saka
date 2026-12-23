@@ -1,0 +1,42 @@
+{
+  "id": "ch3_boss_intro",
+  "narrator_mode": "black_screen",
+  "location": "Singgasana Prabu Dewata Cengkar",
+  "bg": "istana_cengkar",
+  "bgm": "palace_throne",
+  "ambient": "palace",
+  "atmosphere": "crimson",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch3_narasi_02",
+      "text": "Pengawal andalan raja itu pun tersungkur. Prabu Dewata Cengkar langsung berdiri dari takhta batunya dengan wajah geram.",
+      "chars": []
+    },
+    {
+      "who": "Prabu Dewata Cengkar",
+      "speaker": "dewata_cengkar",
+      "vo": "ch3_boss_01_cengkar",
+      "sfx": "gong",
+      "stage": "Berdiri geram di depan singgasana",
+      "text": "Memalukan! Pengawal istana kalah di depan singgasana sendiri!",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "dewata_cengkar", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch3_boss_02_aji",
+      "text": "Maaf, Paduka. Kalau begitu, bagaimana dengan permintaanku tadi?"
+    },
+    {
+      "who": "Prabu Dewata Cengkar",
+      "speaker": "dewata_cengkar",
+      "vo": "ch3_boss_03_cengkar",
+      "effect": "shake",
+      "text": "Permintaanmu?! Baru menjatuhkan satu pengawal, kau sudah berani menagih janji kepada raja? Biar aku sendiri yang mengajarimu sopan santun!"
+    }
+  ]
+}

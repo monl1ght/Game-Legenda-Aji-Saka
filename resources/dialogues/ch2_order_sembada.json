@@ -1,0 +1,54 @@
+{
+  "id": "ch2_order_sembada",
+  "narrator_mode": "black_screen",
+  "location": "Pendopo Istana Medang Kamulan",
+  "bg": "istana_ajisaka",
+  "bgm": "palace_royal",
+  "ambient": "wind",
+  "atmosphere": "warm",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch4_narasi_01",
+      "text": "Pagi tiba dengan tenang di Istana Medang Kamulan. Dari pendopo yang sejuk, Aji Saka memanggil Sembada.",
+      "chars": []
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch4_01_aji",
+      "stage": "Menatap ke arah laut di kejauhan",
+      "text": "Sembada, sudah lama sekali keris pusakaku kutitipkan kepada Dora di Pulau Majeti. Sejak hari itu, kita belum pernah mengirimkan kabar ke sana.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "sembada", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch4_02_sembada",
+      "text": "Benar, Tuanku. Dora pasti masih setia menjaganya seorang diri. Apakah Tuanku hendak mengambil keris itu sekarang?"
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch4_03_aji",
+      "stage": "Menghela napas pelan",
+      "text": "Ingin rasanya aku segera ke sana. Tetapi Medang Kamulan baru saja pulih dari ketakutan... rakyat masih membutuhkan kehadiranku di istana."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch4_04_sembada",
+      "text": "Kalau Tuanku belum bisa meninggalkan istana, biarlah aku yang berangkat ke Pulau Majeti untuk mengambil keris pusaka Tuanku."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch4_05_aji",
+      "stage": "Terdiam sejenak, menimbang hatinya",
+      "text": "Aku percaya penuh kepadamu, Sembada. Namun hati kecilku tetap merasa berat... sudah terlalu lama aku tidak menemui Dora secara langsung."
+    }
+  ]
+}

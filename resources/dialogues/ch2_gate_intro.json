@@ -1,0 +1,53 @@
+{
+  "id": "ch2_gate_intro",
+  "narrator_mode": "black_screen",
+  "location": "Gerbang Istana Medang Kamulan",
+  "bg": "gerbang_istana",
+  "bgm": "palace_dark",
+  "ambient": "palace",
+  "atmosphere": "crimson",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch2_narasi_01",
+      "text": "Setibanya di gerbang istana, langkah Aji Saka terhenti. Beberapa prajurit bersenjata tombak berjaga di depan pintu masuk.",
+      "chars": []
+    },
+    {
+      "who": "Pengawal Istana",
+      "speaker": "pengawal_istana",
+      "vo": "ch2_gate_01_pengawal",
+      "text": "Mau ke mana kau? Rakyat jelata dilarang mendekat ke gerbang istana.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "pengawal_istana", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch2_gate_02_aji",
+      "text": "Aku hendak menghadap Prabu Dewata Cengkar. Tolong izinkan aku masuk."
+    },
+    {
+      "who": "Pengawal Istana",
+      "speaker": "pengawal_istana",
+      "vo": "ch2_gate_03_pengawal",
+      "stage": "Menerjang dengan tombak ke arah Aji Saka",
+      "sfx": "spear",
+      "effect": "shake",
+      "text": "Lancang sekali ucapanmu! Tak ada yang boleh masuk tanpa panggilan raja!",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "pengawal_istana", "side": "right", "expr": "angry"}
+      ]
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch2_gate_04_aji",
+      "stage": "Menangkis serangan",
+      "text": "Rupanya kau lebih suka bicara dengan ujung tombak. Baiklah, kalau itu keinginanmu."
+    }
+  ]
+}

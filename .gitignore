@@ -1,0 +1,20 @@
+# Godot 4 cache & generated files
+.godot/
+*.tmp
+*.bak
+*.log
+
+# Export & build outputs
+android/
+export/
+builds/
+*.apk
+*.aab
+*.pck
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~

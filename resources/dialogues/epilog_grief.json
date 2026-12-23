@@ -1,0 +1,92 @@
+{
+  "id": "epilog_grief",
+  "narrator_mode": "black_screen",
+  "location": "Istana Medang Kamulan — Pendopo",
+  "bg": "istana_ajisaka",
+  "bgm": "palace_royal",
+  "ambient": "wind",
+  "atmosphere": "solemn",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch8_narasi_01",
+      "text": "Hari demi hari berlalu di Medang Kamulan. Kehidupan rakyat perlahan membaik di bawah pemerintahan Aji Saka. Namun, sejak keberangkatannya menuju Pulau Majeti, Sembada tak kunjung kembali. Tak ada pula kabar yang sampai ke istana.",
+      "chars": []
+    },
+    {
+      "who": "Patih Kamulan",
+      "speaker": "patih_kamulan",
+      "vo": "ch8_01_patih",
+      "stage": "Menghampiri Aji Saka yang termenung",
+      "text": "Paduka, hidangan sudah disiapkan sejak tadi. Apakah Paduka belum ingin makan?",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "patih_kamulan", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch8_02_aji",
+      "stage": "Menoleh sekilas ke arah Patih",
+      "text": "Nanti saja, Patih. Apa belum ada kabar dari Sembada? Seharusnya ia sudah kembali beberapa hari yang lalu."
+    },
+    {
+      "who": "Patih Kamulan",
+      "speaker": "patih_kamulan",
+      "vo": "ch8_03_patih",
+      "stage": "Menjawab tenang menenangkan Aji Saka",
+      "text": "Belum, Paduka. Barangkali ia masih bersama Dora di Majeti. Sudah lama pula mereka tidak bertemu."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch8_04_aji",
+      "bgm": "none",
+      "cam": "focus_left",
+      "cam_dur": 0.9,
+      "stage": "Mendadak terdiam, tatapannya berubah",
+      "text": "Dora... Pesanku waktu itu..."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch8_05_aji",
+      "sfx": "gong",
+      "cam": "close_tension",
+      "cam_dur": 0.65,
+      "stage": "Wajah memucat, berbalik menghadap Patih",
+      "text": "Aku melarang Dora menyerahkan keris itu kepada siapa pun selain diriku sendiri! Patih... dan aku yang menyuruh Sembada mengambilnya!"
+    },
+    {
+      "who": "Patih Kamulan",
+      "speaker": "patih_kamulan",
+      "vo": "ch8_06_patih",
+      "stage": "Terkejut memahami kegelisahan Aji Saka",
+      "text": "Kalau keduanya tetap memegang perintah Paduka... jangan-jangan..."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch8_07_aji",
+      "sfx": "step",
+      "cam": "two_shot",
+      "cam_dur": 0.6,
+      "stage": "Beranjak tergesa meninggalkan pendopo",
+      "text": "Siapkan perahu, Patih! Aku harus ke Majeti sekarang juga. Untuk sementara, kupercayakan kerajaan ini kepadamu."
+    },
+    {
+      "who": "NARATOR",
+      "vo": "ch8_narasi_02",
+      "bg": "pulau_majeti_senja",
+      "location": "Pulau Majeti — Senja",
+      "atmosphere": "solemn",
+      "bgm": "none",
+      "ambient": "ocean",
+      "cam": "normal",
+      "cam_dur": 0.1,
+      "text": "Aji Saka segera berlayar menuju Pulau Majeti. Sepanjang perjalanan, ia berharap kekhawatirannya tidak menjadi kenyataan. Menjelang senja, ia akhirnya tiba di pulau yang pernah ditinggalkannya.",
+      "chars": []
+    }
+  ]
+}

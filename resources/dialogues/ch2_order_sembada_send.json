@@ -1,0 +1,55 @@
+{
+  "id": "ch2_order_sembada_send",
+  "narrator_mode": "black_screen",
+  "location": "Pendopo Istana Medang Kamulan",
+  "bg": "istana_ajisaka",
+  "bgm": "palace_royal",
+  "ambient": "wind",
+  "atmosphere": "warm",
+  "lines": [
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch4_send_01_aji",
+      "stage": "Memantapkan hati",
+      "text": "Baiklah, Sembada. Untuk saat ini, aku tetap harus menjaga Medang Kamulan. Berlayarlah ke Pulau Majeti, dan bawa kembali keris pusaka yang kutitipkan kepada Dora.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "sembada", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch4_send_02_sembada",
+      "stage": "Menunduk hormat",
+      "text": "Baik, Tuanku. Aku akan berangkat hari ini juga."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch4_send_03_aji",
+      "atmosphere": "solemn",
+      "text": "Sampaikan kepada Dora bahwa Medang Kamulan kini sudah aman dari Prabu Dewata Cengkar. Katakan pula, aku memintanya menyerahkan keris itu kepadamu untuk dibawa ke istana."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch4_send_04_sembada",
+      "text": "Akan kusampaikan semuanya, Tuanku. Begitu mendengar kabar ini, Dora pasti langsung menyerahkannya."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch4_send_05_aji",
+      "text": "Jaga dirimu baik-baik di perjalanan, Sembada. Aku menanti kepulanganmu bersama pusaka itu di istana."
+    },
+    {
+      "who": "NARATOR",
+      "vo": "ch4_send_narasi_01",
+      "effect": "fade_black",
+      "text": "Dengan penuh ketaatan, Sembada berlayar menyeberangi lautan menuju Pulau Majeti. Di balik titah itu, Aji Saka telah terlupa pada pesan mutlak yang dulu pernah ia ucapkan sendiri kepada Dora.",
+      "chars": []
+    }
+  ]
+}

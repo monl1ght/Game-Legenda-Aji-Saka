@@ -1,0 +1,91 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3]
+
+[sub_resource type="FastNoiseLite" id="Noise"]
+seed = 612
+frequency = 0.031
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="Flow"]
+noise = SubResource("Noise")
+seamless = true
+seamless_blend_skirt = 0.14
+
+[sub_resource type="Shader" id="Sky"]
+code = "shader_type canvas_item;
+render_mode unshaded;
+uniform sampler2D flow : repeat_enable, filter_linear_mipmap;
+uniform float sec;
+uniform float heat;
+uniform float dawn;
+uniform float wave;
+uniform float follow;
+uniform float eclipse_lock;
+uniform float floor_pan;
+uniform float drift_back;
+varying vec4 tint;
+
+void vertex() {
+	tint = COLOR;
+}
+
+void fragment() {
+	// The horizon stays level while the two cloud banks pass at different speeds.
+	vec2 p = UV + vec2(0.0, floor_pan);
+	vec2 q = (p - vec2(0.5,0.391)) * vec2(1.77778,1.0);
+	q += follow * vec2(0.59, 0.115);
+	float d = length(q);
+	float sky = smoothstep(0.0,0.14,p.y) * (1.0-smoothstep(0.635,0.719,p.y));
+	float drift = texture(flow, p * vec2(0.88,1.23) - sec * vec2(0.021,0.039)).r - 0.50;
+	float speed = sky * smoothstep(0.18,0.35,d);
+	float breeze = sin(sec * 0.63 + 3.0 * p.x + 1.7 * p.y);
+	vec2 uv = p + speed * vec2(0.022 * breeze + 0.008 * drift,0.009 * drift + 0.005 * breeze);
+	uv.x = 0.5 + (uv.x - 0.5) * (1.0 - 0.061 * sky);
+	uv.x += (1.0 - uv.x) * 0.18 * follow;
+	uv.y += (uv.y - 0.83) * -0.12 * follow;
+	vec2 normal = q / max(0.001,d);
+	float front = 1.0 - smoothstep(0.0,0.089,abs(d-0.91*wave));
+	uv -= normal * front * 0.027 * (1.0 - wave) * smoothstep(0.0,0.16,wave);
+	vec3 base = texture(TEXTURE, clamp(uv,vec2(0.001),vec2(0.999))).rgb;
+	// Build a crisp umbra and a rim-lit corona independently of the painted sky.
+	float disc = 1.0 - smoothstep(0.171,0.175,d);
+	vec3 shadow = mix(vec3(0.008,0.009,0.019),vec3(0.098,0.038,0.018),pow(min(1.0,d/0.175),6.0));
+	base = mix(base,shadow,disc);
+	float flame = 0.0;
+	if (d < 0.78) {
+		vec2 ray = normal * 0.54;
+		float n = texture(flow, ray - vec2(0.045,0.108) * sec + drift * 0.139).r;
+		float f = texture(flow, ray * 2.72 - 0.142 * sec + normal * (d - 0.19 * sec) * 0.86).r;
+		float arc = n * 0.73 + f * 0.27;
+		float corona = max(d-0.173,0.0);
+		flame = smoothstep(0.168,0.179,d) * exp(-corona * (10.0 + (1.0-arc) * 26.0))
+			* (0.24 + 4.3 * smoothstep(0.39,0.79,arc));
+		float rays = max(n * n * f * 4.0 - 0.14,0.0) * exp(-corona * 5.3);
+		flame += rays * smoothstep(0.172,0.191,d) * (0.19 + 0.71*heat);
+		flame *= (1.0-smoothstep(0.50,0.77,d)) * (1.0 - 0.84 * eclipse_lock);
+		float rim = exp(-abs(d-0.174) * 215.0);
+		float aureole = exp(-abs(d-0.174) * 14.0);
+		base += vec3(0.96,0.27,0.033) * aureole * (0.18 + 0.34*arc + 0.25*dawn) * (1.0-disc);
+		base += vec3(1.0,0.36,0.038) * flame * (0.37 + heat * 0.94);
+		base += vec3(1.0,0.88,0.47) * rim * (1.62 + arc * 0.63 + heat);
+		// The moon uncovers the burning surface from left to right.
+		float moon = length(q - vec2(0.4,-0.064)*dawn);
+		float opening = smoothstep(0.17,0.176,moon) * (1.0-smoothstep(0.168,0.177,d));
+		float granules = texture(flow,p*vec2(3.2,1.8)+vec2(drift*0.05,sec*0.044)).r;
+		vec3 star = mix(vec3(1.0,0.23,0.028),vec3(1.0,0.94,0.51),granules+0.16);
+		base = mix(base,star + vec3(0.41,0.21,0.06) * smoothstep(0.135,0.17,d),opening);
+	}
+	float floor_light = smoothstep(0.8,0.855,p.y) * exp(-abs(q.x)*6.5);
+	base += vec3(1.0,0.39,0.074) * floor_light * (0.57*heat + 0.41*dawn) * (0.71+drift);
+	base += vec3(0.98,0.40,0.12) * front * (1.0-wave) * 0.38 * smoothstep(0.01,0.2,wave);
+	// The reflected sun dims while the five rays carry the light into the foreground.
+	base *= mix(vec3(1.0), vec3(0.36,0.31,0.39), follow);
+	float wipe = 1.09 - 1.19 * drift_back + 0.028 * sin(5.5 * UV.x + 2.0 * drift_back);
+	float distance_to_front = UV.y - wipe;
+	float glow = exp(-abs(distance_to_front)*36.0) * smoothstep(0.0,0.12,drift_back);
+	base += vec3(1.0,0.56,0.13) * glow;
+	COLOR = vec4(base,1.0-smoothstep(-0.057,0.05,distance_to_front))*tint;
+}"
+
+[resource]
+shader = SubResource("Sky")
+shader_parameter/flow = SubResource("Flow")

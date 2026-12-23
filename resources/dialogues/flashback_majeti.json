@@ -1,0 +1,103 @@
+{
+  "id": "flashback_majeti",
+  "location": "Pulau Majeti — Titipan di Bawah Pohon",
+  "bg": "pulau_majeti",
+  "bgm": "majeti",
+  "ambient": "ocean",
+  "atmosphere": "sepia",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "text": "Alkisah, pada zaman dahulu, seorang pemuda cakap bernama Aji Saka dari Hindustan berkelana ke tanah Jawa. Ia ditemani dua sahabat setianya, Dora dan Sembada. Dalam perjalanan menuju Medang Kamulan, mereka berhenti di Pulau Majeti.",
+      "chars": []
+    },
+    {
+      "who": "NARATOR",
+      "text": "Di bawah naungan pohon besar di Pulau Majeti yang tenang, angin berembus lembut sebelum perjalanan panjang ke Medang Kamulan dimulai."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "text": "Dora, Sembada, kita telah sampai di Pulau Majeti. Kita beristirahat sebentar sebelum meneruskan perjalanan ke Medang Kamulan.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "dora", "side": "center", "expr": "talk"},
+        {"id": "sembada", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "text": "Baik, Tuanku. Perjalanan masih panjang. Tubuh kita pun perlu tenaga."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "text": "Aku akan menyiapkan perbekalan yang tersisa."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "stage": "Mengambil keris pusakanya dan menatap Dora",
+      "effect": "zoom_in",
+      "text": "Dora, aku tidak berniat membawa keris pusaka ini ke Medang Kamulan. Aku ingin kau menjaganya.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "dora", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "text": "Keris pusaka ini, Tuanku?"
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "sfx": "gong",
+      "text": "Ya. Jangan pernah menyerahkan keris ini kepada siapa pun. Tetap tinggal di Pulau Majeti. Tunggu sampai aku sendiri datang untuk mengambilnya."
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "stage": "Menerima keris dengan khidmat",
+      "effect": "zoom_reset",
+      "text": "Aku bersumpah, Tuanku. Selama hidupku, keris ini tidak akan kuserahkan kepada siapa pun selain Paduka."
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "text": "Aku percaya kepadamu, Dora."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "text": "Aji Saka, kita harus segera berangkat agar sampai di Medang Kamulan sebelum malam.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "dora", "side": "center", "expr": "talk"},
+        {"id": "sembada", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "text": "Ya. Dora, jagalah dirimu. Kita akan bertemu lagi."
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "stage": "Menatap kepergian Aji Saka dan Sembada",
+      "text": "Aku akan menunggu, Tuanku.",
+      "chars": [
+        {"id": "dora", "side": "center", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "NARATOR",
+      "text": "Tinggallah Dora seorang diri di pulau itu. Siang dan malam ia menjaga keris pusaka, setia menanti janji tuannya — sebuah sumpah yang kelak ia pegang hingga embusan napas terakhirnya.",
+      "effect": "fade_black",
+      "chars": []
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "ch2_reunion_dora",
+  "narrator_mode": "black_screen",
+  "portrait_breath": true,
+  "location": "Pulau Majeti",
+  "bg": "pulau_majeti",
+  "bgm": "majeti",
+  "ambient": "ocean",
+  "atmosphere": "majeti_siang",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch6_narasi_01",
+      "sfx": "step",
+      "cam": "wide",
+      "text": "Setelah berhari-hari mengarungi lautan, Sembada akhirnya tiba di Pulau Majeti. Tak jauh dari tempat ia menambatkan perahunya, tampak Dora sedang berjaga di bawah pohon beringin.",
+      "chars": []
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch6_01_dora",
+      "cam": "two_shot",
+      "cam_dur": 1.0,
+      "stage": "Menghampiri Sembada, lalu menoleh ke perahu",
+      "text": "Sembada! Akhirnya kau kembali! Sudah lama sekali aku menunggu kabar dari kalian. Eh, di mana Tuanku Aji Saka? Beliau tidak ikut denganmu?",
+      "chars": [
+        {"id": "sembada", "side": "left", "expr": "talk"},
+        {"id": "dora", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch6_02_sembada",
+      "cam": "focus_left",
+      "cam_dur": 0.9,
+      "stage": "Tersenyum menyambut sahabatnya",
+      "text": "Ada kabar baik, Dora. Dewata Cengkar sudah dikalahkan. Sekarang Aji Saka menjadi raja di Medang Kamulan."
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch6_03_dora",
+      "cam": "focus_right",
+      "cam_dur": 0.85,
+      "stage": "Terkejut sekaligus gembira",
+      "text": "Benarkah? Tuanku sudah menjadi raja? Syukurlah! Selama ini aku selalu bertanya-tanya bagaimana keadaan kalian di sana."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch6_04_sembada",
+      "cam": "focus_left",
+      "cam_dur": 0.85,
+      "stage": "Berbicara tenang kepada sahabatnya",
+      "text": "Beliau masih sibuk mengurus kerajaan, jadi belum bisa kembali kemari. Itulah sebabnya aku datang. Beliau memintaku mengambil keris pusakanya."
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch6_05_dora",
+      "stage": "Senyumnya perlahan menghilang",
+      "bgm": "majeti_tension",
+      "atmosphere": "majeti_teduh",
+      "atmosphere_dur": 1.15,
+      "cam": "focus_right",
+      "cam_dur": 1.05,
+      "text": "Keris pusaka? Beliau menyuruhmu mengambil keris yang dititipkan di sini?"
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch6_06_sembada",
+      "cam": "two_shot",
+      "cam_dur": 0.9,
+      "stage": "Belum menyadari adanya persoalan",
+      "text": "Ya, keris yang beliau titipkan kepadamu sebelum kita berangkat dulu. Di mana kau menyimpannya?"
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch6_07_dora",
+      "sfx": "memory_chime",
+      "cam": "two_shot",
+      "cam_dur": 1.0,
+      "insert": {
+        "path": "res://assets/cinematics/prolog/handoff_contact.png",
+        "caption": "Amanat di Bawah Beringin — Pulau Majeti"
+      },
+      "stage": "Menahan diri, teringat sumpah awal",
+      "text": "Keris itu masih kusimpan baik-baik. Tapi, Sembada... sebelum berangkat, beliau berpesan agar aku tidak menyerahkannya kepada siapa pun. Aku harus menunggu sampai beliau sendiri datang mengambilnya."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch6_08_sembada",
+      "insert": "",
+      "cam": "focus_left",
+      "cam_dur": 0.9,
+      "stage": "Sedikit terkejut, berbicara tenang",
+      "text": "Oh, begitu rupanya. Kalau itu yang membuatmu ragu, ikut saja denganku ke Medang Kamulan. Kau bisa menyerahkan keris itu langsung kepada beliau."
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch6_09_dora",
+      "cam": "focus_right",
+      "cam_dur": 0.9,
+      "stage": "Menggeleng pelan",
+      "text": "Aku juga diminta menunggu beliau di pulau ini. Bagaimana kalau beliau datang kemari sementara aku sudah pergi?"
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch6_10_sembada",
+      "cam": "focus_left",
+      "cam_dur": 1.0,
+      "bg_fade": {
+        "bg": "pulau_majeti_senja",
+        "dur": 2.8
+      },
+      "atmosphere": "majeti_senja",
+      "atmosphere_dur": 2.6,
+      "location": "Pulau Majeti — Menjelang Senja",
+      "stage": "Berusaha meyakinkan Dora",
+      "text": "Dora, beliau sendiri yang mengutusku kemari. Kalau memang bisa datang sendiri, untuk apa beliau menyuruhku menempuh perjalanan sejauh ini?"
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch6_11_dora",
+      "cam": "focus_right",
+      "cam_dur": 0.95,
+      "stage": "Menatap Sembada dengan sungguh-sungguh",
+      "text": "Bukan berarti aku tidak percaya padamu, Sembada. Kau tentu mengenalku. Sejak kapan aku berani mengabaikan pesan beliau?"
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch6_12_sembada",
+      "sfx": "step",
+      "cam": "close_tension",
+      "cam_dur": 1.15,
+      "stage": "Ekspresinya berubah serius",
+      "text": "Lalu apa yang harus kukatakan kepada beliau nanti? Aku sudah sampai di Majeti, bertemu denganmu, tapi pulang tanpa membawa kerisnya?",
+      "chars": [
+        {"id": "sembada", "side": "left", "expr": "angry"},
+        {"id": "dora", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Dora",
+      "speaker": "dora",
+      "vo": "ch6_13_dora",
+      "cam": "close_tension",
+      "cam_dur": 1.0,
+      "stage": "Berat hati, tetapi tetap teguh",
+      "text": "Katakan bahwa kerisnya masih aman bersamaku. Jika beliau datang, aku akan segera menyerahkannya. Maaf, Sembada. Aku tidak berani berbuat lebih dari itu."
+    },
+    {
+      "who": "NARATOR",
+      "vo": "ch6_narasi_02",
+      "effect": "fade_black",
+      "cam": "wide",
+      "text": "Pertemuan yang semula penuh kegembiraan itu perlahan berubah menjadi perselisihan. Hingga menjelang senja, keduanya belum juga menemukan jalan keluar. Sembada tak ingin kembali tanpa membawa keris, sementara Dora tetap berpegang pada pesan yang telah diterimanya.",
+      "chars": []
+    }
+  ]
+}

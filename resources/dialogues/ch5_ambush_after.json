@@ -1,0 +1,41 @@
+{
+  "id": "ch5_ambush_after",
+  "narrator_mode": "black_screen",
+  "location": "Pulau Persinggahan — Selat Nusantara",
+  "bg": "pulau_persinggahan",
+  "bgm": "medang_tension",
+  "ambient": "ocean",
+  "atmosphere": "warm",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch5_narasi_02",
+      "sfx": "hit",
+      "text": "Kedua anak buah penyamun tersungkur di pasir. Pimpinan mereka pun tak sanggup lagi melanjutkan pertarungan. Dengan napas tersengal, ia perlahan mundur.",
+      "chars": []
+    },
+    {
+      "who": "Pimpinan Penyamun",
+      "speaker": "penyamun",
+      "vo": "ch5_after_01_penyamun",
+      "stage": "Mundur dengan napas tersengal",
+      "text": "Sudah, cukup! Kami menyerah! Hei, kalian berdua, cepat bangun! Kita pergi!",
+      "chars": [
+        {"id": "sembada", "side": "left", "expr": "talk"},
+        {"id": "penyamun", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch5_after_02_sembada",
+      "text": "Pergilah. Jangan lagi kalian ganggu orang yang singgah di pantai ini."
+    },
+    {
+      "who": "NARATOR",
+      "vo": "ch5_narasi_03",
+      "text": "Ketiga penyamun itu segera meninggalkan pantai. Setelah mengisi persediaan air, Sembada kembali ke perahunya dan melanjutkan pelayaran menuju Pulau Majeti untuk menemui Dora.",
+      "chars": []
+    }
+  ]
+}

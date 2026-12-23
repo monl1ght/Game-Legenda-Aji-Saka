@@ -1,0 +1,27 @@
+# Hanacaraka • aset gerak tangan dan reaksi Prabu
+
+Kedua atlas PNG dibuat dengan ImageGen bawaan pada 18 Desember 2026, menggunakan ilustrasi karakter dari proyek Aji Saka. Semua pose memakai latar transparan. Godot mengatur pencahayaan dan penempatan efek saat permainan berjalan.
+
+## Gerak telapak Aji Saka
+
+- [aji_dorong.png](../assets/ui/battle/hanacaraka/aji_dorong.png) berukuran 1254 × 1254 piksel. Empat gambar dibaca dari kiri ke kanan, lalu ke baris kedua.
+- Gambar awal dan akhir berasal dari [aji_hening.png](../assets/ui/battle/hanacaraka/aji_hening.png) dan [aji_ult_climax.png](../assets/ui/battle/hanacaraka/aji_ult_climax.png).
+- Setiap sel berukuran 627 × 627 piksel. Jika ilustrasi diganti, sesuaikan titik mata dan telapak di `EYES` dan `PALMS` dalam [hanacaraka_cinematic.gd](../scripts/ui/hanacaraka_cinematic.gd).
+
+### Prompt asli
+
+```text
+Create ONE 2 by 2 transparent sprite atlas for an original game's hero Aji Saka. The attached images are the first and last drawings of one hand-animated shot. Draw the FOUR consecutive IN-BETWEEN animation drawings, one per cell reading across each row, to bridge these two poses. Four separate equal-size frames, square 1:1 canvas divided into equal quadrants with EMPTY transparent gutters. Absolutely no borders, labels, typography, background, extra faces or effects. Pencil-clean sharp professional anime keyframes matching both reference designs, exact same hair and handsome face, brown eyes, dark charcoal green mandarin jacket with gold buttons and short single chain, diamond buckle, batik and two brown batik headband tails whipping to viewer's LEFT. Each image a thigh-up crop, see entire hair and both hands with generous transparent margins all around each figure. Same head scale, screen angle, perspective and lighting across cells. His fist on the viewer's LEFT stays clenched near his ribs. His casting hand on viewer's RIGHT MUST show exactly five anatomically convincing fingers, its palm opening towards us and screen-right. Smooth action arcs, correct elbows. TOP LEFT: head tilts up from lowered pose, eyelids starting to lift, lips closed, bright pinprick held in curled casting fingers close to chest. TOP RIGHT: head up and focused eyes looking to screen right, teeth set, casting wrist rotates so palm faces outward near the shoulder, fingers partly curled, elbow bent. BOTTOM LEFT: start the thrust, mouth opening, casting forearm halfway extended toward viewer's upper right, elbow still bent, fingers beginning to fan, strong foreshortening. BOTTOM RIGHT: calling out, upper body follows through, palm at eye level extended three quarters out towards upper right, all fingers splayed, about to reach pose 2 in the reference. Tiny warm pinpoint at center of palm in all frames, no flares. Keep all hand shapes legible. All characters entirely inside their quadrant, separated by transparent space.
+```
+
+## Prabu Dewata Cengkar dalam wujud manusia
+
+- [prabu_tangkis.png](../assets/ui/battle/hanacaraka/prabu_tangkis.png) berukuran 2172 × 724 piksel dan menggunakan desain Prabu dari [sprite pertarungan](../assets/dewata/).
+- Tiga sel sejajar berukuran 724 × 724 piksel memperlihatkan Prabu mengangkat lengan, terpukul mundur, lalu membungkuk menahan sakit. Letak telapak kaki setiap gambar terdapat di `FOOT_PINS` dalam [hanacaraka_strike.gd](../scripts/ui/hanacaraka_strike.gd).
+- [cahaya_sabda.gdshader](../assets/ui/battle/hanacaraka/cahaya_sabda.gdshader) menerangi lengan dan jubah mengikuti datangnya berkas cahaya. Wujud raksasa mempertahankan sprite fase kedua.
+
+### Prompt asli
+
+```text
+Produce a single transparent RGBA wide landscape 3-column video game sprite sheet of the exact same full-body chibi king in the attached project sprites. One row of THREE completely isolated same-size drawings, centered at 16.7%, 50%, 83.3% of canvas. Leave empty transparent gutters and margins, keep every crown, foot, sleeve, hair strand and cape within its cell. NO text, shadows, glows, weapons, props, scenery, particles, ground, or motion trails. These are three key poses for the king reacting to a celestial attack coming from upper LEFT. STRICT identity: match reference precisely, same short height of about 3.8 heads, simple compact chibi anime, flat muted colors, thin black outlines, angular expressive red eyes, pale skin, simple angular golden coronet with leaf on side and dark red gem, long straight dark brown loose hair, maroon floor-length open royal coat with wide sleeves, straight black tunic and golden vertical strip, gold belt and black boots. Face LEFT in every drawing. Both soles on a shared baseline close to bottom, head close to top. Left frame: alert, startled, head tipped up toward upper left, torso tensed leaning back a little, eyes wide, one sleeve and forearm raised to shield his eyes from above and the other hand still near chest. Middle frame: massive blow from upper left, torso knocked backwards toward RIGHT, knees buckling as his legs brace, eyes closed tightly and mouth wincing, his arms and long hair and cloak flare hard to the RIGHT, crown stays firmly on his head. Right frame: recovering, slumping forward a little, one knee deeply bent, hand clutches chest, eyes shut in pain, other arm trails, fabric and hair settle back down, still standing. Strong clearly distinct silhouettes. Use the original extremely simple clean flat art style of the two full-body references, no extra ornament. Critical: Three characters in three evenly spaced cells.
+```

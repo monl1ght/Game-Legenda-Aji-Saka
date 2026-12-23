@@ -1,0 +1,82 @@
+{
+  "id": "ch5_ambush_intro",
+  "narrator_mode": "black_screen",
+  "location": "Pulau Persinggahan — Selat Nusantara",
+  "bg": "pulau_persinggahan",
+  "bgm": "medang_tension",
+  "ambient": "ocean",
+  "atmosphere": "warm",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch5_narasi_01",
+      "sfx": "step",
+      "text": "Dalam pelayarannya menuju Pulau Majeti, Sembada singgah di sebuah pulau untuk mencari air. Namun, belum jauh ia berjalan dari perahunya, tiga orang penyamun muncul dan menghadang langkahnya.",
+      "chars": []
+    },
+    {
+      "who": "Pimpinan Penyamun",
+      "speaker": "penyamun",
+      "vo": "ch5_intro_01_penyamun",
+      "stage": "Menghadang di depan jalur perahu",
+      "text": "Hei, berhenti! Mau ke mana kau?",
+      "chars": [
+        {"id": "sembada", "side": "left", "expr": "talk"},
+        {"id": "penyamun", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch5_intro_02_sembada",
+      "text": "Aku hanya hendak mengambil air. Setelah itu aku akan melanjutkan perjalanan."
+    },
+    {
+      "who": "Pimpinan Penyamun",
+      "speaker": "penyamun",
+      "vo": "ch5_intro_03_penyamun",
+      "stage": "Melirik pakaian Sembada",
+      "text": "Mengambil air? Dari pakaianmu saja sudah kelihatan kalau kau orang istana. Apa yang kau bawa?"
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch5_intro_04_sembada",
+      "text": "Hanya bekal perjalanan. Tak ada barang berharga yang bisa kalian ambil."
+    },
+    {
+      "who": "Pimpinan Penyamun",
+      "speaker": "penyamun",
+      "vo": "ch5_intro_05_penyamun",
+      "text": "Biar kami sendiri yang memeriksanya. Tinggalkan bawaanmu di sini. Perahumu juga, kalau kau masih ingin selamat."
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch5_intro_06_sembada",
+      "stage": "Menjawab tenang namun tegas",
+      "text": "Aku sedang menjalankan perintah raja. Aku membutuhkan perahu itu untuk melanjutkan perjalanan. Carilah orang lain."
+    },
+    {
+      "who": "Pimpinan Penyamun",
+      "speaker": "penyamun",
+      "vo": "ch5_intro_07_penyamun",
+      "sfx": "step",
+      "stage": "Memberi isyarat kepada kedua anak buahnya",
+      "text": "Kau pikir aku takut pada rajamu?! Ayo, kita hajar dia!"
+    },
+    {
+      "who": "Sembada",
+      "speaker": "sembada",
+      "vo": "ch5_intro_08_sembada",
+      "sfx": "slash",
+      "effect": "shake",
+      "stage": "Memasang kuda-kuda bersiap bertarung",
+      "text": "Aku tak berniat mencari keributan. Tapi kalau kalian memaksa, aku tak punya pilihan.",
+      "chars": [
+        {"id": "sembada", "side": "left", "expr": "angry"},
+        {"id": "penyamun", "side": "right", "expr": "talk"}
+      ]
+    }
+  ]
+}

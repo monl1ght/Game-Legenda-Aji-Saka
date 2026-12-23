@@ -1,0 +1,40 @@
+{
+  "id": "ch1_coronation",
+  "narrator_mode": "black_screen",
+  "location": "Istana Medang Kamulan",
+  "bg": "istana_penobatan",
+  "bgm": "palace_royal",
+  "ambient": "wind",
+  "atmosphere": "warm",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch3_cor_narasi_01",
+      "text": "Kabar jatuhnya Prabu Dewata Cengkar menyebar cepat ke seluruh desa. Rumah-rumah yang lama terkunci kini kembali terbuka.",
+      "chars": []
+    },
+    {
+      "who": "Patih Kamulan",
+      "speaker": "patih_kamulan",
+      "vo": "ch3_cor_01_patih",
+      "text": "Aji Saka... rakyat tak pernah sebahagia ini. Kami semua memohon kesediaanmu untuk memimpin Medang Kamulan.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "patih_kamulan", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch3_cor_02_aji",
+      "text": "Jika itu kepercayaan rakyat, aku menerimanya, Patih. Mulai hari ini, tidak ada lagi yang harus hidup dalam ketakutan."
+    },
+    {
+      "who": "NARATOR",
+      "vo": "ch3_cor_narasi_02",
+      "atmosphere": "solemn",
+      "text": "Hari-hari berlalu dalam damai. Namun di balik tenangnya istana, Aji Saka mulai teringat kepada Dora dan keris pusaka yang ia titipkan di Pulau Majeti.",
+      "chars": []
+    }
+  ]
+}

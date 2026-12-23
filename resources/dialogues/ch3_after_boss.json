@@ -1,0 +1,49 @@
+{
+  "id": "ch3_after_boss",
+  "narrator_mode": "black_screen",
+  "location": "Singgasana Prabu Dewata Cengkar",
+  "bg": "istana_cengkar",
+  "bgm": "palace_throne",
+  "ambient": "palace",
+  "atmosphere": "crimson",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch3_narasi_03",
+      "text": "Tenaga Aji Saka sudah terkuras setelah menghadapi para pengawal, lalu beradu kekuatan dengan Prabu Dewata Cengkar. Sadar takkan menang bila memaksakan diri, ia menjatuhkan lutut — berpura-pura kalah.",
+      "chars": []
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch3_after_01_aji",
+      "stage": "Terengah, bertumpu pada satu lutut",
+      "text": "Cukup, Paduka... tenagaku sudah habis. Aku menyerah.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "dewata_cengkar", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Prabu Dewata Cengkar",
+      "speaker": "dewata_cengkar",
+      "vo": "ch3_after_02_cengkar",
+      "stage": "Tertawa congkak penuh kemenangan",
+      "effect": "shake",
+      "text": "Hahaha! Akhirnya berlutut juga kau! Baru segitu saja sudah tak berdaya — lalu beraninya kau bicara soal syarat di hadapanku?"
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch3_after_03_aji",
+      "text": "Nyawaku kini di tangan Paduka. Namun sebelum Paduka menyantapku... bukankah tadi Paduka sudah menyanggupi permintaanku? Tanah seluas ikat kepalaku saja."
+    },
+    {
+      "who": "Prabu Dewata Cengkar",
+      "speaker": "dewata_cengkar",
+      "vo": "ch3_after_04_cengkar",
+      "stage": "Menyeringai serakah, tak sabar menyantap Aji Saka",
+      "text": "Kain sekecil itu?! Hahaha! Tak perlu berlama-lama — akan kuukur cepat sekarang juga, supaya kau bisa langsung kusantap!"
+    }
+  ]
+}

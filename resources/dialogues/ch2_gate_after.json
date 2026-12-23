@@ -1,0 +1,41 @@
+{
+  "id": "ch2_gate_after",
+  "narrator_mode": "black_screen",
+  "location": "Gerbang Istana Medang Kamulan",
+  "bg": "gerbang_istana",
+  "bgm": "palace_dark",
+  "ambient": "palace",
+  "atmosphere": "crimson",
+  "lines": [
+    {
+      "who": "NARATOR",
+      "vo": "ch2_narasi_02",
+      "sfx": "step",
+      "text": "Pengawal itu tersungkur. Mendengar keributan di gerbang, prajurit istana lainnya segera berdatangan dan mengepung Aji Saka.",
+      "chars": []
+    },
+    {
+      "who": "Aji Saka",
+      "speaker": "aji_saka",
+      "vo": "ch2_gate_05_aji",
+      "stage": "Menurunkan tangan, tidak lagi melawan",
+      "text": "Tahan senjata kalian. Aku datang bukan untuk memberontak, melainkan menyerahkan diri sebagai santapan Prabu Dewata Cengkar.",
+      "chars": [
+        {"id": "aji_saka", "side": "left", "expr": "talk"},
+        {"id": "pengawal_istana", "side": "right", "expr": "talk"}
+      ]
+    },
+    {
+      "who": "Pengawal Istana",
+      "speaker": "pengawal_istana",
+      "vo": "ch2_gate_06_pengawal",
+      "text": "Kau menyerahkan diri untuk menjadi santapan Prabu? ... Baik. Kawal dia menghadap Prabu sekarang!"
+    },
+    {
+      "who": "NARATOR",
+      "vo": "ch2_narasi_03",
+      "text": "Di bawah pengawalan ketat para prajurit, Aji Saka dibawa masuk menuju ruang singgasana.",
+      "chars": []
+    }
+  ]
+}
